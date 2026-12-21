@@ -44,7 +44,7 @@ jobs:
     env:
       PAIR_APP: erpnext
       OTHER_REPO: Dinext-pro/dinext_platform
-      OTHER_REF: de9b663eb808e8ffbe7d38a0a3233a45745831a6
+      OTHER_REF: ab9c6d4cafee0127a051161040bb6a3a1afc37a7
       CI: 'true'
       NODE_OPTIONS: --max-old-space-size=4096
     steps:
